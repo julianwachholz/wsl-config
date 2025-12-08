@@ -121,6 +121,9 @@ if ! shopt -oq posix; then
   fi
 fi
 
+source /usr/share/bash-completion/completions/git
+complete -o bashdefault -o default -o nospace -F __git_wrap__git_main g
+
 # only run one ssh-agent
 SSH_ENV="$HOME/.ssh/environment"
 function start_agent {
