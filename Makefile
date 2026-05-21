@@ -6,7 +6,7 @@ update:
 	cp .bashrc .gitconfig .gitignore_global ${HOME}/
 
 install:
-	git pull origin master
+	git pull origin main
 	bash -e ./setup.sh
 	$(MAKE) update
 

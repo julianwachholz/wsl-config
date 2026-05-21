@@ -1,7 +1,7 @@
 [user]
 	name = Julian Wachholz
 	email = julian@wachholz.ch
-	signingkey = 7595F9144CE9BA4B
+	#signingkey = 7595F9144CE9BA4B
 
 [core]
 	pager = less -FRSX
@@ -15,12 +15,11 @@
 	c = commit
 	recommit = !git commit -eF $(git rev-parse --git-dir)/COMMIT_EDITMSG
 	co = checkout
-	com = checkout master
+	com = checkout main
 	d = diff
 	b = branch
 	p = push
-	div = divergence
-	pom = push origin master
+	pom = push origin main
 	fa = fetch --all
 	aa = add --all
 	ua = reset HEAD
@@ -45,4 +44,4 @@
 	default = simple
 
 [commit]
-	gpgsign = true
+	#gpgsign = true
